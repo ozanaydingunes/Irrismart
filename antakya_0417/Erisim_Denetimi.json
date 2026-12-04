@@ -1,0 +1,100 @@
+{
+  "tarih": "2026-12-04",
+  "ortam": "Claude Code bulut oturumu (sınırlı ağ politikası)",
+  "araclar": {
+    "Python": "3 (var)",
+    "Node.js": "22 (var)",
+    "FFmpeg/FFprobe": "6.1.1 (var, drawtext+loudnorm)",
+    "OpenCV, PySceneDetect, ImageHash, faster-whisper, yt-dlp, openpyxl": "pip ile kuruldu",
+    "Chromium/Playwright": "önceden kurulu",
+    "CPU/RAM/Disk": "4 çekirdek, 15 GB RAM, ~60 GB boş"
+  },
+  "platformlar": {
+    "YouTube": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "TikTok": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Instagram": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Facebook": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "X / Twitter": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Dailymotion": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Vimeo": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Internet Archive": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Wikimedia Commons": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Google": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Bing": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "DuckDuckGo": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Yandex": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    },
+    "Haber ajansları (AA, Reuters)": {
+      "ana_sayfa": "ENGELLİ (proxy 403)",
+      "arama": "hayır",
+      "video_temini": "hayır",
+      "not": "ortam ağ politikası izin vermiyor"
+    }
+  },
+  "sonuc": "Bulut ortamından hiçbir video kaynağına erişilemedi. Ağ izni değişikliği uygulanamadı (servis reddetti / mobil onay yok). Çözüm: Termux ile telefonda üretim (Wikimedia Commons, açık lisans).",
+  "sosyal_medya_notu": "YouTube/TikTok/Instagram/Facebook/X kullanım koşulları indirmeye genel olarak izin vermez; ağ açık olsa bile bu platformlardan dosya indirilmez."
+}
